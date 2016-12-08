@@ -1,9 +1,11 @@
-Welcome to my nodemcu starter guide wiki!
+**Hello IoT World!**
 
-I'm planning to start studying a few about developing small NodeMCU ESP8266 projects.
+Welcome to my NodeMCU starter guide wiki!
 
-As IoT is booming as a new concept of building simple home solutions, I'm feeling very excited by sharing my skills with the public, since there few and confusing content about this on the internet.
+I'm planning to start studying a few about developing small NodeMCU(ESP8266) projects.
 
-So then, this Wiki is just getting starded. But soon will be more and more exercises and tutorials all for free =)
+As IoT is booming as a new concept of building simple and fun home solutions, I'm feeling very excited by sharing my skills with the public, since there few and confusing content about this on the internet. 
 
-Thanks, and sorry for the mess! o/
+So then, this Wiki is just getting started as I gather more knowledge and experiences about coding with the Arduino IDE. But soon there will be more exercises and tutorials all for free =)
+
+Thanks for your time, and sorry for the mess! o/
