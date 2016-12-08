@@ -1,4 +1,4 @@
-**Hello IoT World!**
+## Hello IoT World!
 
 Welcome to my NodeMCU starter guide wiki!
 
