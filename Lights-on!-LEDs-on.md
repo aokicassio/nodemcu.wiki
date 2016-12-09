@@ -41,7 +41,7 @@ Use jumper cable to connect LED to negative. Then another one to connect to GND 
 
 This exercise requires only a few lines of code. 
 
-As we have taken only 2 gpio as outputs, we need only to initialize two pinMode() on setup() procedure.
+As we have taken only 1 gpio as output, we need only to initialize onepinMode() on setup() procedure.
 
 The **loop()** procedure will be responsible for calling digitalWrite() function (which is responsible for interacting with the LEDs).
 
